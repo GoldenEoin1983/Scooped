@@ -1,0 +1,35 @@
+{
+    "version": "2.12.1",
+    "description": "Go TUI frontend for winget (Windows Package Manager) — built with Bubble Tea, Bubbles, and Lip Gloss",
+    "homepage": "https://github.com/kts982/wintui",
+    "license": "MIT",
+    "architecture": {
+        "arm64": {
+            "url": "https://github.com/kts982/wintui/releases/download/v2.12.1/wintui_2.12.1_windows_arm64.exe",
+            "hash": "03ccbbc62803eb5b76eda9affad626c72c8f12a2caa992a4d0e58bfe289ae172"
+        },
+        "amd64": {
+            "url": "https://github.com/kts982/wintui/releases/download/v2.12.1/wintui_2.12.1_windows_amd64.exe",
+            "hash": "d1e3985756bfba184eb914db23a49b73fe65997f9f56eae04e7bf9ccca688f75"
+        }
+    },
+    "bin": "wintui.exe",
+    "checkver": {
+        "url": "https://api.github.com/repos/kts982/wintui/releases",
+        "jsonpath": "$[0].tag_name",
+        "regex": "v([\\d.]+-?[\\w.]*)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/kts982/wintui/releases/download/v$version/wintui_$version_windows_arm64.exe"
+            },
+            "amd64": {
+                "url": "https://github.com/kts982/wintui/releases/download/v$version/wintui_$version_windows_amd64.exe"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
