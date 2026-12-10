@@ -1,16 +1,16 @@
 {
-    "version": "0.2.1",
+    "version": "0.25.0",
     "description": "MCP server giving AI agents reliable access to language server protocol — 66 tools, 33 CI-verified languages, persistent sessions.",
     "homepage": "https://github.com/blackwell-systems/agent-lsp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.2.1/agent-lsp_windows_amd64.zip",
-            "hash": "e73ea3f71824ef615026be9bf996cbfb57300b0ef9a7250bfb568a946e12f2e8"
+            "url": "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.25.0/agent-lsp_windows_amd64.zip",
+            "hash": "741536255c021c448d3e468ecfa3d8d5ae9cf6e142647741b55862667d4501df"
         },
         "arm64": {
-            "url": "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.2.1/agent-lsp_windows_arm64.zip",
-            "hash": "486c49c6cce4d1341d04b7788ad334c7be7478184e61967c4473971fbca59ebd"
+            "url": "https://github.com/blackwell-systems/agent-lsp/releases/download/v0.25.0/agent-lsp_windows_arm64.zip",
+            "hash": "c807954e8252cbea5fd1437f7dd8267d58519ebf20ad24013814b6f518874711"
         }
     },
     "bin": "agent-lsp.exe",
