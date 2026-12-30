@@ -1,0 +1,38 @@
+{
+    "version": "2026.12.29.145729",
+    "description": "Extension designed to enhance the usability of ComfyUI",
+    "homepage": "https://github.com/Comfy-Org/ComfyUI-Manager",
+    "license": "GPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Comfy-Org/ComfyUI-Manager/archive/refs/heads/main.zip",
+            "hash": "1b494b6f83505d8db8cf8f5fbf6baf96bc9f62b285340577e02498e78f07ce57",
+            "installer": {
+                "script": [
+                    "$NodeDir = \"$(appdir ComfyUI)/current/ComfyUI/custom_nodes/ComfyUI-Manager\"",
+                    "Remove-Item $NodeDir -Recurse -Force -ErrorAction Ignore",
+                    "Copy-Item $original_dir $NodeDir -Recurse -Force"
+                ]
+            }
+        }
+    },
+    "depends": "ScoopForge/comfyui",
+    "uninstaller": {
+        "script": [
+            "$NodeDir = \"$(appdir ComfyUI)/current/ComfyUI/custom_nodes/ComfyUI-Manager\"",
+            "if (Test-Path $NodeDir) { Remove-Item $NodeDir -Recurse -Force }"
+        ]
+    },
+    "extract_dir": "ComfyUI-Manager-main",
+    "checkver": {
+        "url": "https://api.github.com/repos/Comfy-Org/ComfyUI-Manager/commits/main",
+        "jsonpath": "$.commit.committer.date",
+        "regex": "(?<year>\\d{4})-(?<month>\\d{2})-(?<day>\\d{2})T(?<hour>\\d{2}):(?<min>\\d{2}):(?<sec>\\d{2})Z",
+        "replace": "${year}.${month}.${day}.${hour}${min}${sec}"
+    },
+    "autoupdate": {
+        "64bit": {
+            "url": "https://github.com/Comfy-Org/ComfyUI-Manager/archive/refs/heads/main.zip"
+        }
+    }
+}

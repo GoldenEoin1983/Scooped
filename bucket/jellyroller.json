@@ -5,7 +5,7 @@
     "license": "GPL-2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/LSchallot/JellyRoller/releases/download/v1.2.0/jellyroller-1.2.1-x86_64-windows.tar.gz",
+            "url": "https://github.com/LSchallot/JellyRoller/releases/download/v1.2.1/jellyroller-1.2.1-x86_64-windows.tar.gz",
             "hash": "3b6f0fd9adf52be29827e215305ebb890a256c053b28e6d7810dd6ed8b9c6a02"
         }
     },
